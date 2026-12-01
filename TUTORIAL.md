@@ -1,8 +1,7 @@
 # Configuração Android e Firestore — Windows / VS Code
-Base didática: Conectando Flutter ao Firestore, Karen Selbach Borges, nov. 2026, pp. 8–25; arquitetura model/views/util do lembrete_aniversario_firestore.
 
 1. Extraia o ZIP em pasta nova. Abra a pasta que contém pubspec.yaml. Instale Android Studio, SDK Android (API 35 ou superior), ferramentas de linha de comando e JDK compatível com Gradle (17). No terminal: `flutter doctor -v`, `flutter doctor --android-licenses`, `flutter pub get`. Se o Gradle herdado for incompatível com seu SDK, faça backup da pasta android e gere novamente com `flutter create --platforms=android --org com.example .`; restaure as permissões GPS e internet do manifesto e minSdk 23.
-2. Em https://console.firebase.google.com crie um projeto novo, Firestore Standard, região São Paulo (southamerica-east1), modo produção. Em Authentication > Sign-in method habilite Anonymous. Não use o projeto da professora.
+2. Em https://console.firebase.google.com crie um projeto novo, Firestore Standard, região São Paulo (southamerica-east1), modo produção. Em Authentication > Sign-in method habilite Anonymous. 
 3. Instale Node.js LTS. Execute `npm install -g firebase-tools`, `firebase login`, `dart pub global activate flutterfire_cli`. Se flutterfire não for reconhecido, acrescente `%LOCALAPPDATA%\Pub\Cache\bin` ao PATH e reabra o VS Code.
 4. Execute `flutterfire configure --platforms=android` na raiz. Selecione seu projeto e o identificador com.example.censo_aves_flutter. Confirme a criação de lib/firebase_options.dart e android/app/google-services.json (se ausente, baixe o JSON do app Android no console). Nunca copie os arquivos Firebase da referência.
 5. Em Firestore > Rules cole firestore.rules e publique. Cada UID tem acesso apenas à sua própria árvore. Não são regras de administrador institucional.
