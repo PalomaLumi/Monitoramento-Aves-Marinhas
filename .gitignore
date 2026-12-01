@@ -1,0 +1,44 @@
+# Flutter e Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Android e Gradle
+android/.gradle/
+android/.kotlin/
+android/local.properties
+android/key.properties
+android/app/build/
+android/captures/
+
+# Configuracoes locais do Firebase
+android/app/google-services.json
+lib/firebase_options.dart
+.firebaserc
+
+# Credenciais e chaves privadas
+*.jks
+*.keystore
+.env
+.env.*
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Aplicativos compilados
+*.apk
+*.aab
+
+# Dados cientificos e backups
+dados/
+exports/
+backups/
+
+# Arquivos temporarios
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
